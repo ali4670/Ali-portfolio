@@ -1,5 +1,7 @@
 # Ali Portfolio (Legacy Version)
 
+![Project banner](./assets/banner.svg)
+
 A personal portfolio website project (React + Vite + TypeScript).
 
 ## Status
